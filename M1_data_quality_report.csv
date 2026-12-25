@@ -1,0 +1,6 @@
+Issue,Rows affected,Action
+Duplicate order IDs,3702,Removed duplicate order records
+Test orders,900,Excluded test orders
+UTC timestamps,102224,Converted UTC timestamps to IST
+City name variations,0,Standardized city names
+Refund records,10005,Kept separately as negative GMV rows
