@@ -1,0 +1,13 @@
+Question,Business Question,Answer,Unit,Notes
+1,Cleaned delivered orders across all 16 weeks,316981,orders,
+2,Net GMV by city since launch,"Bengaluru: ₹32,091,202.91; Mumbai: ₹29,137,953.11; Gurugram: ₹16,988,364.42; Hyderabad: ₹16,775,099.24",INR,Ranked highest to lowest
+3,Night order share since launch,16.89,%,
+4,Night vs Day AOV,Night: ₹475.08; Day: ₹575.30,INR,
+5,Night vs Day on-time delivery,Night: 80.31%; Day: 66.58%,%,
+6,Contribution margin per order: Night vs Day,Night: ₹-21.52; Day: ₹97.17,INR/order,Night includes night-store fixed costs; zero-order store-nights included.
+7,City with most negative CM per night order,Hyderabad: ₹-52.14,INR/order,
+8,Night repeat customer rate,85.72,%,Customers with 2+ night orders / customers with at least 1 night order
+9,Refund rate: Night vs Day,Night: 3.71%; Day: 1.66%,%,Uses refund-row timestamps; verify refund linkage before final submission.
+10,Duplicate order rows removed,3702,rows,
+11,Raw rows timestamped UTC,102224,rows,
+12,Night orders per assigned user: Free delivery vs Control,Free delivery: 0.7467; Control: 0.6501; Lift: 14.85%,orders/user,
